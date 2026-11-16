@@ -1,8 +1,28 @@
 {
   "projects": [
     {
+      "name": "Fire Spotlight",
+      "projectUrl": "firespotlight",
+      "tagline": "Fire Training Videos",
+      "categories": ["Videography", "Video Editing"],
+      "thumbnail": "/firespotlight/firespotlight-thumbnail.jpg",
+      "thumbnailAlt": "A laptop placed on a desk with a Fire Spotlight video playing on the laptop screen.",
+      "projectDescription": "Fire Spotlight is a media company for Super Vacuum Manufacturing to promote firefighting content. As one of their multi-media designers, I would attend various firefighter training events where I would cover the event taking photos and videos. We would then create short, informational videos from the training exercises that we would then share on our website and socials.",
+      "deliverables": ["Vertical/Horizontal Social Media Videos"],
+      "images": [
+        {
+          "imageLink": "https://www.dropbox.com/scl/fi/wck8gmwsaxidinor6uc8d/HeelCommunication.mp4?rlkey=wwwiuuatxaczxx9ph7u60eckw&raw=1",
+          "imageAlt": "Women's Skill Day Heel Communication video"
+        },
+        {
+          "imageLink": "https://www.dropbox.com/scl/fi/xn0kguyzldhlpe7spcr38/VerticalVentilation.mp4?rlkey=4cwqo4okh7b5z87czhufmpicl&raw=1",
+          "imageAlt": "Women's Skill Day Safety Rules video"
+        }
+      ]
+    },
+    {
       "name": "Super Vacuum Manufacturing",
-      "projectUrl": "supervac",
+      "projectUrl": "sueprvac",
       "tagline": "Social Media Videos",
       "categories": ["Photography", "Motion Graphics"],
       "thumbnail": "/supervac/supervac-thumbnail.jpg",
@@ -10,6 +30,10 @@
       "projectDescription": "During my time as a Multimedia Designer at Super Vacuum Manufacturing, my main responsibilities were photographing the firetrucks and other products we produced. I also assisted with filming and editing videos including product showcases, product demos, and interviews.",
       "deliverables": ["Product Photography", "Social Media Videos"],
       "images": [
+        {
+          "imageLink": "https://www.dropbox.com/scl/fi/mtrni9elc987s6lm7pwmr/HernandoCounty-1337-PhotoReel.mp4?rlkey=6fwz36or9aumwgujysahw5x5y&raw=1",
+          "imageAlt": "Hernando County Heavy Rescue video"
+        },
         {
           "imageLink": "https://www.dropbox.com/scl/fi/p9xjzft6hq5hnbd3raegl/clark-county-heavy-rescue.mp4?rlkey=04vgjg8z3c0us45wj3wp9ai7k&raw=1",
           "imageAlt": "Clark County Heavy Rescue video"
@@ -21,18 +45,6 @@
         {
           "imageLink": "https://www.dropbox.com/scl/fi/37v5botm2fp08poenhhcg/federal-heights-pixel.mp4?rlkey=c4d5t8eib56ry2m7b8vga4t4a&st=6s8kai3d&raw=1",
           "imageAlt": "Federal Heights Pixel video"
-        },
-        {
-          "imageLink": "https://www.dropbox.com/scl/fi/fv4nnhw7jcidyprh539bh/loveland-rescue-pumper.mp4?rlkey=fbs7r730u1acqwg1p160jjrzg&st=otfb5gcs&raw=1",
-          "imageAlt": "Loveland Rescue Pumper video"
-        },
-        {
-          "imageLink": "https://www.dropbox.com/scl/fi/08o9ezcackv4qfk3j8c5e/surprise-water-supply.mp4?rlkey=4bhc5pxktl9ynbkimwrwzyr4y&st=gzt4d08s&raw=1",
-          "imageAlt": "Surprise Water Supply video"
-        },
-        {
-          "imageLink": "https://www.dropbox.com/scl/fi/572iggxooj75sr4w7y12g/san-diego-air-light.mp4?rlkey=8lcyuir2i51mv8owrsfdhfayt&raw=1",
-          "imageAlt": "San Diego Medium Rescue video"
         }
       ]
     },
