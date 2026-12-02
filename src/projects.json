@@ -1,26 +1,6 @@
 {
   "projects": [
     {
-      "name": "Fire Spotlight",
-      "projectUrl": "firespotlight",
-      "tagline": "Fire Training Videos",
-      "categories": ["Videography", "Video Editing"],
-      "thumbnail": "/firespotlight/firespotlight-thumbnail.jpg",
-      "thumbnailAlt": "A laptop placed on a desk with a Fire Spotlight video playing on the laptop screen.",
-      "projectDescription": "Fire Spotlight is a media company for Super Vacuum Manufacturing to promote firefighting content. As one of their multi-media designers, I would attend various firefighter training events where I would cover the event taking photos and videos. We would then create short, informational videos from the training exercises that we would then share on our website and socials.",
-      "deliverables": ["Vertical/Horizontal Social Media Videos"],
-      "images": [
-        {
-          "imageLink": "https://www.dropbox.com/scl/fi/wck8gmwsaxidinor6uc8d/HeelCommunication.mp4?rlkey=wwwiuuatxaczxx9ph7u60eckw&raw=1",
-          "imageAlt": "Women's Skill Day Heel Communication video"
-        },
-        {
-          "imageLink": "https://www.dropbox.com/scl/fi/xn0kguyzldhlpe7spcr38/VerticalVentilation.mp4?rlkey=4cwqo4okh7b5z87czhufmpicl&raw=1",
-          "imageAlt": "Women's Skill Day Safety Rules video"
-        }
-      ]
-    },
-    {
       "name": "Super Vacuum Manufacturing",
       "projectUrl": "sueprvac",
       "tagline": "Social Media Videos",

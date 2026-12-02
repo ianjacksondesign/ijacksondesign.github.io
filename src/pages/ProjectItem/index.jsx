@@ -62,8 +62,7 @@ export default function ProjectItem() {
           <Row className="g-3">
             {project.images.map((img) => (
               <Col xs={12} lg={6}>
-                {project.name === "Super Vacuum Manufacturing" ||
-                "Fire Spotlight" ? (
+                {project.name === "Super Vacuum Manufacturing" ? (
                   <video loop controls>
                     <source src={img.imageLink} />
                   </video>
